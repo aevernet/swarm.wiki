@@ -5,4 +5,12 @@
 Self-Hosted Docker Swarm Code Repository
 </h1>
 
-## Table of Contents
+### Table of Contents
+
+* [Home][home]
+* [Appendices][appendices]
+
+
+
+[home]: https://github.com/aevernet/swarm/wiki
+[appendices]: https://github.com/aevernet/swarm/wiki/Appendices
